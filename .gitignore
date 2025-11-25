@@ -1,0 +1,6 @@
+# build-directories
+build/
+build-*/
+
+# IDE-specific files and directories
+.vscode/
